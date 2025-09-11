@@ -2,7 +2,7 @@ import os
 from selene import browser, be, have
 
 
-def test_form(setting_browser):
+def test_form(setting_browser, open_browser):
 
     browser.element('#firstName').type('Алина')
     browser.element('#lastName').type('Истомина')
